@@ -65,7 +65,7 @@ Also, if you are implementing your own logging solution, this may be a good star
 |Key|Type|Value|
 |---|----|-----|
 |`logLevel`|String|Threshold below which no log output will occur|
-|`logLevels`|Array<String>|List of all available log levels in order from least severe to most|
+|`logLevels`|Array[String]|List of all available log levels in order from least severe to most|
 |`getLogFunctionName`|Function||
 |`formatOutput`|Function||
 |`enrichMessage`|Function||
