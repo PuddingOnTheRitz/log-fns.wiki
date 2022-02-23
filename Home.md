@@ -29,9 +29,9 @@ Also, if you want to implement your own logging solution, this is a great starti
 # Features
 * Easy to understand and use.
 * Functional-style code with low cyclomatic complexity.
-* No Object-Oriented/Imperative/Mutable coding is required.
+* No object-oriented/imperative/mutable coding is required.
 * Tiny (~5KB unpacked).
-* No runtime dependencies.
+* No dependencies.
 * Very customizable.
 
 # Configuration
