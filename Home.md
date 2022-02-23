@@ -27,5 +27,6 @@ Well, most of the time we are just logging to the console, and if that's all you
 ## Features
 * Easy to understand and use.
 * Functional-style code with low cyclomatic complexity.
-* Highly customizable.
+* Small (~5KB unpacked).
+* Very customizable.
 
