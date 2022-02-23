@@ -66,11 +66,11 @@ Also, if you are implementing your own logging solution, this may be a good star
 |---|----|-----|
 |`logLevel`|String|Threshold below which no log output will occur|
 |`logLevels`|Array[String]|List of all available log levels in order from least severe to most|
-|`getLogFunctionName`|Function||
-|`formatOutput`|Function||
-|`enrichMessage`|Function||
-|`writeOutput`|Function||
-|`noOp`|Function||
+|`getLogFunctionName`|Function|Determines the log function name for a given log level|
+|`formatOutput`|Function|Formats the output of the log message|
+|`enrichMessage`|Function|Adds data such as the current timestamp to the output|
+|`writeOutput`|Function|Writes the output to a destination such as the console|
+|`noOp`|Function|Does nothing - called when a function's corresponding log level is not enabled|
 
 ## Log Level
 * A **log level** is a conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
