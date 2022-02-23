@@ -1,5 +1,5 @@
 # Quick Start
-Install `log-fns`
+Installation
 ```bash
 npm i log-fns
 
