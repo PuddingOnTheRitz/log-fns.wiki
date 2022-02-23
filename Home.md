@@ -48,7 +48,9 @@ The default log level is `'INFO'`, which means any messages associated with the 
 
 ### Configuring the Log Level
 ```javascript
-const logger = createLogger({ logLevel: 'DEBUG' });
+const logger = createLogger({ 
+  logLevel: 'DEBUG' 
+});
     
 logger.trace('Tracing...');
 logger.debug('Debugging...');
