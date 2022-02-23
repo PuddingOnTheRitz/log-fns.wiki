@@ -44,7 +44,7 @@ These log levels are available in order from _most_ verbose or _least_ severe, t
 ```javascript
 ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
 ```
-The default log level is `INFO`, which means any messages associated with the `TRACE` OR `DEBUG` levels will not be output, and all others will.
+The default log level is `'INFO'`, which means any messages associated with the `TRACE` OR `DEBUG` levels will not be output, and all others will.
 
 ### Configuring the Log Level
 ```javascript
