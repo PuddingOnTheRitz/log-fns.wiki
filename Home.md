@@ -19,7 +19,7 @@ _Output_
 ```
 
 # Abstract
-`log-fns` is a simple lightweight logging library for JavaScript.
+The `log-fns` project is a simple lightweight logging library for JavaScript.
 
 # Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is probably for you.
