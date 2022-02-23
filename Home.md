@@ -38,7 +38,7 @@ Also, if you are implementing your own logging solution, this may be a good star
 # Features
 * Easy to understand and use.
 * No object-oriented/imperative/mutable coding is required.
-* Tiny (~5KB unpacked).
+* Tiny _(~5KB unpacked)_.
 * No dependencies.
 * Very customizable.
 
@@ -64,7 +64,7 @@ Also, if you are implementing your own logging solution, this may be a good star
 ```
 ## Log Level
 * A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
-* It is configured by setting the case-sensitive value of `logLevel` to one of the available levels in the configuration argument of `createLogger()` (case-sensitive).
+* It is configured by setting the case-sensitive value of `logLevel` to one of the available levels in the configuration argument of `createLogger()` _(case-sensitive)_.
 * Each log level is associated with a function of the _same name_, but in all _lower-case_.
 
 ### Available Levels
