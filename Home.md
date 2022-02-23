@@ -24,7 +24,7 @@ Output
 # Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is definitely for you.
 
-Also, if you want to build your own logging tool, this is a great starting point, as it is highly configurable and extensible.
+Also, if you want to implement your own logging solution, this is a great starting point, as it is highly configurable and extensible.
 
 # Features
 * Easy to understand and use.
