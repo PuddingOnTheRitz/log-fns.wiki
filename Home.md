@@ -14,7 +14,7 @@ logger.info('Hello, log-fns!');
 ```
 
 _Output_
-```json
+```
 {"timestamp":"2022-02-23T03:06:35.206Z","logLevel":"TRACE","message":"Hello, log-fns!"}
 ```
 
@@ -50,7 +50,7 @@ const logger = createLogger({ logLevel: 'DEBUG' });
 logger.debug(`Today is ${new Date()}`);
 ```
 _Output_
-```bash
+```
 {"timestamp":"2022-02-23T05:08:08.451Z","logLevel":"DEBUG","message":"Today is Tue Feb 22 2022 21:08:08 GMT-0800 (Pacific Standard Time)"}
 ```
 
