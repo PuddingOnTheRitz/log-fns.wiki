@@ -8,16 +8,16 @@ npm i log-fns
 ```javascript
 const { createLogger } = require('log-fns');
 
-// Create a logger with the default configuration.
+// Create a logger with the default configuration
 const logger = createLogger();
 
-// Log a string.
+// Log a string
 logger.info('Hello, log-fns!');
 
-// Log an object.
+// Log an object
 logger.info({ greeting: 'Hello', name: 'Joan' });
 
-// Defer calculation of an expensive message so it is not called if the log level isn't enabled.
+// Defer calculation of an expensive message so it is not called if the log level isn't enabled
 logger.trace(() => 'Hello, expensive trace message!');
 ```
 
@@ -36,11 +36,11 @@ Well, most of the time we are just logging to the console, and if that's all you
 Also, if you are implementing your own logging solution, this may be a good starting point, as it is highly configurable.
 
 # Features
-* Easy to understand and use.
-* No object-oriented/imperative/mutable coding is required.
-* Tiny _(~5KB unpacked)_.
-* No dependencies.
-* Very customizable.
+* Easy to understand and use
+* No object-oriented/imperative/mutable coding is required
+* Tiny _(~5KB unpacked)_
+* No dependencies
+* Very customizable
 
 # Configuration
 ## Default Configuration
