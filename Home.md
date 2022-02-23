@@ -38,7 +38,7 @@ Also, if you are implementing your own logging solution, this may be a good star
 A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
 
 ### Available Levels
-These log levels are available in order from _most_ verbose/_least_ severe, to _least_ verbose/_most_ severe:
+These log levels are available in order from _most_ verbose or _least_ severe, to _least_ verbose or _most_ severe:
 ```javascript
 ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
 ```
