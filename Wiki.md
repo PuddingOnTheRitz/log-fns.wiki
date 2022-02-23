@@ -34,3 +34,10 @@ Also, if you want to implement your own logging solution, this is a great starti
 * No runtime dependencies.
 * Very customizable.
 
+# Usage
+## Concepts
+## Setting the Log Level
+## Using Custom Log Levels
+## Customizing the Log Function Names
+## Customizing the Log Format
+## Customizing the Output 
