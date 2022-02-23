@@ -48,8 +48,8 @@ The default log level is `INFO`, which means any messages associated with the `T
 ```javascript
 const logger = createLogger({ logLevel: 'DEBUG' });
     
-logger.debug('Debugging...');
 logger.trace('Tracing...');
+logger.debug('Debugging...');
 logger.warn('Warning...');
 ```
 _Output_
