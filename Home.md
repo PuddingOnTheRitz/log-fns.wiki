@@ -4,7 +4,7 @@ Installation
 npm i log-fns
 
 ```
-Usage
+Basic Usage
 ```javascript
 const { createLogger } = require('log-fns');
 
