@@ -13,7 +13,7 @@ const logger = createLogger();
 logger.info('Hello, log-fns!');
 ```
 
-## Output
+_Output_
 ```bash
 {"logLevel":"TRACE","message":"Hello, log-fns!","timestamp":"2022-02-23T03:06:35.206Z"}
 ```
@@ -49,6 +49,10 @@ The default log level is `INFO`, which means any messages associated with the `T
 ```javascript
 const logger = createLogger({ logLevel: 'DEBUG' });
 logger.debug(`Today is ${new Date()}`);
+```
+_Output_
+```bash
+{"logLevel":"DEBUG","message":"Today is Tue Feb 22 2022 21:08:08 GMT-0800 (Pacific Standard Time)","timestamp":"2022-02-23T05:08:08.451Z"}
 ```
 
 ## Custom Log Levels
