@@ -36,13 +36,14 @@ Also, if you want to implement your own logging solution, this is a great starti
 
 # Configuration
 ## Log Level
-A 'log level' is conceptual threshold below which no log output will occur. 
+A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
 
 By default, these log levels are available, in order from _most_ detailed or verbose, to _least_:
 ```javascript
  ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
 ```
 
+The default value is `INFO`
 
 ### Setting the Log Level
 
