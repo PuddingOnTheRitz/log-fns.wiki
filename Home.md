@@ -11,6 +11,7 @@ const { createLogger } = require('log-fns');
 const logger = createLogger();
 
 logger.info('Hello, log-fns!');
+
 logger.info(() => 'Hello, expensive deferred message!');
 ```
 
