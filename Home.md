@@ -35,8 +35,9 @@ Also, if you are implementing your own logging solution, this may be a good star
 
 # Configuration
 ## Log Level
-A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
-It is configured by setting the value of `logLevel` to one of the available levels in the configuration argument of `createLogger()`.
+* A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
+* It is configured by setting the case-sensitive value of `logLevel` to one of the available levels in the configuration argument of `createLogger()` (case-sensitive).
+* Each log level is associated with a function of the _same name_, but in all _lower-case_.
 
 ### Available Levels
 These log levels are available in order from _most_ verbose or _least_ severe, to _least_ verbose or _most_ severe:
