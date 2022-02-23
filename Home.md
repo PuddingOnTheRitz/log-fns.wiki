@@ -22,7 +22,7 @@ Output
 ## Abstract
 `log-fns` is a simple lightweight logging library for JavaScript.
 
-## Why another logger?
+## Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is for you.
 Features:
 * Easy to understand and use.
