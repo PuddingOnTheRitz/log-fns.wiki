@@ -34,10 +34,20 @@ Also, if you want to implement your own logging solution, this is a great starti
 * No runtime dependencies.
 * Very customizable.
 
-# Usage
-## Concepts
-## Setting the Log Level
-## Using Custom Log Levels
+# Configuration
+## Log Level
+A 'log level' is conceptual threshold below which no log output will occur. 
+
+By default, these log levels are available, in order from _most_ detailed or verbose, to _least_:
+```javascript
+ ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
+```
+
+
+### Setting the Log Level
+
+
+## Custom Log Levels
 ## Customizing the Log Function Names
 ## Customizing the Log Format
 ## Customizing the Output 
