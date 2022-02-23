@@ -1,10 +1,10 @@
 # Quick Start
-Installation
+## Installation
 ```bash
 npm i log-fns
 
 ```
-Basic Usage
+## Basic Usage
 ```javascript
 const { createLogger } = require('log-fns');
 
@@ -13,7 +13,7 @@ const logger = createLogger();
 logger.info('Hello, log-fns!');
 ```
 
-Output
+## Output
 ```bash
 {"logLevel":"TRACE","message":"Hello, log-fns!","timestamp":"2022-02-23T03:06:35.206Z"}
 ```
