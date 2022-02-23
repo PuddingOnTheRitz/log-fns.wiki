@@ -56,7 +56,6 @@ Also, if you are implementing your own logging solution, this may be a good star
     message,
   }),
   writeOutput: ({ message }) => {
-    // eslint-disable-next-line no-console
     console.log(message);
     return message;
   },
