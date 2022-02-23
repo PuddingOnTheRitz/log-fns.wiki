@@ -1,5 +1,4 @@
-# log-fns
-## Quick Start
+# Quick Start
 Install `log-fns`
 ```bash
 npm i log-fns
@@ -19,10 +18,10 @@ Output
 {"logLevel":"TRACE","message":"Hello, log-fns!","timestamp":"2022-02-23T03:06:35.206Z"}
 ```
 
-## Abstract
+# Abstract
 `log-fns` is a simple lightweight logging library for JavaScript.
 
-## Why?
+# Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is for you.
 Features:
 * Easy to understand and use.
