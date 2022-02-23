@@ -11,11 +11,13 @@ const { createLogger } = require('log-fns');
 const logger = createLogger();
 
 logger.info('Hello, log-fns!');
+logger.info(() => 'Hello, expensive deferred message!');
 ```
 
 _Output_
 ```
 {"timestamp":"2022-02-23T03:06:35.206Z","logLevel":"INFO","message":"Hello, log-fns!"}
+{"timestamp":"2022-02-23T03:06:35.207Z","logLevel":"INFO","message":"Hello, expensive deferred message!"}
 ```
 
 # Abstract
