@@ -28,7 +28,6 @@ Also, if you are implementing your own logging solution, this may be a solid sta
 
 # Features
 * Easy to understand and use.
-* Functional-style code with low cyclomatic complexity.
 * No object-oriented/imperative/mutable coding is required.
 * Tiny (~5KB unpacked).
 * No dependencies.
