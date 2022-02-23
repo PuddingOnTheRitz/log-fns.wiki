@@ -47,11 +47,15 @@ The default log level is `INFO`, which means any messages associated with the `T
 ### Configuring the Log Level
 ```javascript
 const logger = createLogger({ logLevel: 'DEBUG' });
-logger.debug(`Today is ${new Date()}`);
+    
+logger.debug('Debugging...');
+logger.trace('Tracing...');
+logger.warn('Warning...');
 ```
 _Output_
 ```
-{"timestamp":"2022-02-23T05:08:08.451Z","logLevel":"DEBUG","message":"Today is Tue Feb 22 2022 21:08:08 GMT-0800 (Pacific Standard Time)"}
+{"timestamp":"2022-02-23T06:08:04.424Z","logLevel":"DEBUG","message":"Debugging..."}
+{"timestamp":"2022-02-23T06:08:04.452Z","logLevel":"DEBUG","message":"Warning..."}
 ```
 
 ## Custom Log Levels
