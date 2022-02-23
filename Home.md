@@ -15,7 +15,7 @@ logger.info('Hello, log-fns!');
 
 _Output_
 ```
-{"timestamp":"2022-02-23T03:06:35.206Z","logLevel":"TRACE","message":"Hello, log-fns!"}
+{"timestamp":"2022-02-23T03:06:35.206Z","logLevel":"INFO","message":"Hello, log-fns!"}
 ```
 
 # Abstract
@@ -59,7 +59,7 @@ logger.warn('Warning...');
 _Output_
 ```
 {"timestamp":"2022-02-23T06:08:04.424Z","logLevel":"DEBUG","message":"Debugging..."}
-{"timestamp":"2022-02-23T06:08:04.452Z","logLevel":"DEBUG","message":"Warning..."}
+{"timestamp":"2022-02-23T06:08:04.452Z","logLevel":"WARN","message":"Warning..."}
 ```
 
 ## Custom Log Levels
