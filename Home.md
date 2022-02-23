@@ -43,6 +43,26 @@ Also, if you are implementing your own logging solution, this may be a good star
 * Very customizable.
 
 # Configuration
+## Default Configuration
+```javascript
+{
+  enrichMessage: ({ message, logLevel }) => ({
+    timestamp: new Date().toISOString(),
+    logLevel,
+    message,
+  }),
+  formatOutput: (o) => JSON.stringify(o),
+  getLogFunctionName: (logLevel) => logLevel.toLowerCase(),
+  logLevel: 'INFO',
+  logLevels: ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL'],
+  noOp: () => '',
+  writeOutput: ({ message }) => {
+    // eslint-disable-next-line no-console
+    console.log(message);
+    return message;
+  }
+}
+```
 ## Log Level
 * A **log level** is conceptual threshold _below_ which no log output will occur, and _at_ or _above_ which, it will.
 * It is configured by setting the case-sensitive value of `logLevel` to one of the available levels in the configuration argument of `createLogger()` (case-sensitive).
