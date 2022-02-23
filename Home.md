@@ -46,20 +46,21 @@ Also, if you are implementing your own logging solution, this may be a good star
 ## Default Configuration
 ```javascript
 {
+  logLevel: 'INFO',
+  logLevels: ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL'],
+  getLogFunctionName: (logLevel) => logLevel.toLowerCase(),
+  formatOutput: (o) => JSON.stringify(o),
   enrichMessage: ({ message, logLevel }) => ({
     timestamp: new Date().toISOString(),
     logLevel,
     message,
   }),
-  formatOutput: (o) => JSON.stringify(o),
-  getLogFunctionName: (logLevel) => logLevel.toLowerCase(),
-  logLevel: 'INFO',
-  logLevels: ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL'],
-  noOp: () => '',
   writeOutput: ({ message }) => {
+    // eslint-disable-next-line no-console
     console.log(message);
     return message;
-  }
+  },
+  noOp: () => ''
 }
 ```
 ## Log Level
