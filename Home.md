@@ -24,7 +24,7 @@ The `log-fns` project is a simple lightweight logging library for JavaScript.
 # Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is probably for you.
 
-Also, if you are implementing your own logging solution, this may be a good starting point, as it is highly configurable and extensible.
+Also, if you are implementing your own logging solution, this may be a good starting point, as it is highly configurable.
 
 # Features
 * Easy to understand and use.
