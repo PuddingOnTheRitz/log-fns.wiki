@@ -23,6 +23,7 @@ Output
 
 # Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is for you.
+
 Features:
 * Easy to understand and use.
 * Functional-style code with low cyclomatic complexity.
