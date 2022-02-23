@@ -41,13 +41,14 @@ A **log level** is conceptual threshold _below_ which no log output will occur, 
 ### Available Levels
 These log levels are available by default in order from _most_ detailed or verbose, to _least_:
 ```javascript
- ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
+['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FATAL']
 ```
 The default log level is `INFO`, which means any messages associated with the `TRACE` OR `DEBUG` levels will be not be output, and all others will.
 
 ### Configuring the Log Level
 ```javascript
-
+const logger = createLogger({ logLevel: 'DEBUG' });
+logger.debug(`Today is ${new Date()}`);
 ```
 
 ## Custom Log Levels
