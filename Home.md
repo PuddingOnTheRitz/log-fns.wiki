@@ -103,7 +103,9 @@ _Output_
 ## Custom Log Levels
 By default, the log function names are the same as their corresponding log levels, but in all lowercase.
 
-If log levels are not also legal javascript function names, you'll need to customize them.
+If log levels are not also legal javascript function names, you'll need to customize them using the `getLogFunctionName` configuration attribute.
+
+You'll also need to configure the logLevel since it is 'INFO' by default, and if no log levels by that name exist, no log output will occur.
 
 ```javascript
 const logger = createLogger({
