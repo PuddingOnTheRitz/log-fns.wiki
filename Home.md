@@ -149,7 +149,8 @@ _Output_
 By default, output is in `JSON` format, but this can be changed.
 ```javascript
 const logger = createLogger({
-  formatOutput: ({ timestamp, logLevel, message }) => `${timestamp}|${logLevel}|${(typeof message === 'string') ? message : JSON.stringify(message)}`,
+  formatOutput: ({ timestamp, logLevel, message }) => 
+    `${timestamp}|${logLevel}|${(typeof message === 'string') ? message : JSON.stringify(message)}`
 });
 logger.info('Info message...');
 ```
