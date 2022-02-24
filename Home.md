@@ -124,5 +124,24 @@ _Output_
 ```
 
 ## Customizing the Log Function Names
+```javascript
+const logger = createLogger({
+  logLevel: 'REGULAR LOGGING',
+  logLevels: ['VERBOSE LOGGING', 'REGULAR LOGGING', 'ERROR LOGGING'],
+  getLogFunctionName: (logLevel) => ({
+    'VERBOSE LOGGING': 'logVerbose',
+    'REGULAR LOGGING': 'logRegular',
+    'ERROR LOGGING': 'logError',
+  })[logLevel],
+});
+logger.logVerbose('Verbose logging...');
+logger.logRegular('Regular logging...');
+logger.logError('Error logging...');
+```
+_Output_
+```
+{"timestamp":"2022-02-24T02:04:24.046Z","logLevel":"REGULAR LOGGING","message":"Regular logging..."}
+{"timestamp":"2022-02-24T02:04:24.071Z","logLevel":"ERROR LOGGING","message":"Error logging..."}
+```
 ## Customizing the Log Format
 ## Customizing the Output 
