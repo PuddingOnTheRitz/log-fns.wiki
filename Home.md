@@ -151,7 +151,8 @@ By default, output is in `JSON` format, but this can be changed.
 const formatOutput = ({ timestamp, logLevel, message }) => `${timestamp}|${logLevel}|${(typeof message === 'string') ? message : JSON.stringify(message)}`;
 const logger = createLogger({ formatOutput });
 
-logger.info('Info message...');```
+logger.info('Info message...');
+```
 _Output_
 ```
 2022-02-24T02:28:54.858Z|INFO|Info message...
