@@ -101,6 +101,26 @@ _Output_
 ```
 
 ## Custom Log Levels
+By default, the log function names are the same as their corresponding log levels, but in all lowercase.
+
+If log levels are not also legal javascript function names, you'll need to customize them.
+
+```javascript
+const logger = createLogger({
+  logLevel: 'NORMAL',
+  logLevels: ['NORMAL', 'WARNING', 'ERROR'],
+});
+logger.normal('Normal log entry...');
+logger.warning('Warning log entry...');
+logger.error('Error log entry...');
+```
+_Output_
+```
+{"timestamp":"2022-02-24T01:47:23.238Z","logLevel":"NORMAL","message":"Normal log entry..."}
+{"timestamp":"2022-02-24T01:47:23.263Z","logLevel":"WARNING","message":"Warning log entry..."}
+{"timestamp":"2022-02-24T01:47:23.265Z","logLevel":"ERROR","message":"Error log entry..."}
+```
+
 ## Customizing the Log Function Names
 ## Customizing the Log Format
 ## Customizing the Output 
