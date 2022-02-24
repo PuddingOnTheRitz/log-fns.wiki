@@ -1,3 +1,6 @@
+# Abstract
+The `log-fns` project is a simple lightweight logging library for JavaScript.
+
 # Quick Start
 ## Installation
 ```bash
@@ -26,9 +29,6 @@ _Output_
 {"timestamp":"2022-02-23T03:06:35.206Z","logLevel":"INFO","message":"Hello, log-fns!"}
 {"timestamp":"2022-02-23T03:06:35.207Z","logLevel":"INFO","message":{"greeting":"Hello","name":"Joan"}}
 ```
-
-# Abstract
-The `log-fns` project is a simple lightweight logging library for JavaScript.
 
 # Why?
 Well, most of the time we are just logging to the console, and if that's all you are doing, `log-fns` is probably for you.
