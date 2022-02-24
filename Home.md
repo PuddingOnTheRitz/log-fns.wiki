@@ -160,7 +160,7 @@ _Output_
 ## Customizing the Output 
 By default, log entries are written to the console, but this can be changed.
 
-For example, the example below writes errors to `console.error`, and everything else to `console.log`.
+For example, the configuration below writes errors to `console.error`, and everything else to `console.log`.
 ```javascript
 const writeOutput = ({ logLevel, message }) => {
   (logLevel === 'ERROR' ? console.error : console.log)(message);
