@@ -157,6 +157,16 @@ _Output_
 ```
 2022-02-24T02:28:54.858Z|INFO|Info message...
 ```
+## Customizing the message enrichment
+By default, messages are enriched with the timestamp and log level, but this can be changed.
+```javascript
+```
+_Output_
+```
+```
+
+
+
 ## Customizing the Output 
 By default, log entries are written to the console, but this can be changed.
 
