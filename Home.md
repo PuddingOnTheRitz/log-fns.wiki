@@ -146,4 +146,15 @@ _Output_
 {"timestamp":"2022-02-24T02:04:24.071Z","logLevel":"ERROR LOGGING","message":"Error logging..."}
 ```
 ## Customizing the Log Format
+By default, output is in `JSON` format, but this can be changed.
+```javascript
+const logger = createLogger({
+  formatOutput: ({ timestamp, logLevel, message }) => `${timestamp}|${logLevel}|${(typeof message === 'string') ? message : JSON.stringify(message)}`,
+});
+logger.info('Info message...');
+```
+_Output_
+```
+2022-02-24T02:28:54.858Z|INFO|Info message...
+```
 ## Customizing the Output 
