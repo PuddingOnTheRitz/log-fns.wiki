@@ -169,12 +169,12 @@ const writeOutput = ({ logLevel, message }) => {
 const logger = createLogger({ writeOutput });
 
 logger.info('Info message...');
-logger.error('Warn message');
+logger.error('Error message...');
 ```
 _Output_
 ```
 (console.log)
 {"timestamp":"2022-02-24T02:57:53.469Z","logLevel":"INFO","message":"Info message..."}
 (console.error)
-{"timestamp":"2022-02-24T02:57:53.497Z","logLevel":"ERROR","message":"Warn message"}
+{"timestamp":"2022-02-24T02:57:53.497Z","logLevel":"ERROR","message":"Error message..."}
 ```
