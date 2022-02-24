@@ -112,6 +112,7 @@ const logger = createLogger({
   logLevel: 'NORMAL',
   logLevels: ['NORMAL', 'WARNING', 'ERROR'],
 });
+
 logger.normal('Normal log entry...');
 logger.warning('Warning log entry...');
 logger.error('Error log entry...');
@@ -134,6 +135,7 @@ const logger = createLogger({
     'ERROR LOGGING': 'logError',
   })[logLevel],
 });
+
 logger.logVerbose('Verbose logging...');
 logger.logRegular('Regular logging...');
 logger.logError('Error logging...');
