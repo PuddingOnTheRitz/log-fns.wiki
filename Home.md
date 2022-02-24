@@ -158,3 +158,22 @@ _Output_
 2022-02-24T02:28:54.858Z|INFO|Info message...
 ```
 ## Customizing the Output 
+By default, log entries are written to the console, but this can be changed.
+```javascript
+const writeOutput = ({ logLevel, message }) => {
+  const outputFunction = logLevel === 'ERROR' ? console.error : console.log;
+  outputFunction(message);
+  return message;
+};
+const logger = createLogger({ writeOutput });
+
+logger.info('Info message...');
+logger.error('Warn message');
+```
+_Output_
+```
+(console.log)
+{"timestamp":"2022-02-24T02:57:53.469Z","logLevel":"INFO","message":"Info message..."}
+(console.error)
+{"timestamp":"2022-02-24T02:57:53.497Z","logLevel":"ERROR","message":"Warn message"}
+```
