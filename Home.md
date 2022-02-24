@@ -160,9 +160,20 @@ _Output_
 ## Customizing the message enrichment
 By default, messages are enriched with the timestamp and log level, but this can be changed.
 ```javascript
+const enrichMessage = ({ message, logLevel }) => ({
+  unixTime: new Date().getTime(),
+  appName: 'my-app',
+  loggerName: 'my-logger',
+  logLevel,
+  message,
+});
+const logger = createLogger({ enrichMessage });
+
+logger.info('Info message...');
 ```
 _Output_
 ```
+{"unixTime":1645672340194,"appName":"my-app","loggerName":"my-logger","logLevel":"INFO","message":"Info message..."}
 ```
 
 
